@@ -35,9 +35,9 @@ The Mule flows will now reference the above connectors:
 		level="INFO" doc:name="Logger" />
 	<http:request config-ref="httpsClientConnector" path="httpsServer"
 		method="GET" doc:name="HTTP" />
-</flow>
+</flow>`
 
-<flow name="httpsServer">
+`<flow name="httpsServer">
 	<http:listener path="httpsServer" config-ref="httpsServerConnector"
 		doc:name="HTTP" />
 	<logger message="accessed https server successfully!" level="INFO"
